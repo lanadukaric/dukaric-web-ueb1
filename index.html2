@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Medienseite</title>
+</head>
+<body>
+
+<h1>Medienseite</h1>
+
+<p>
+    <img src="img/bild1.jpg"
+         alt="Person"
+         title="Freies Bild"
+         width="400">
+
+    <br><br>
+
+    Bildquelle:<br>
+    Viktoria Borodinova: "Man light portrait"<br>
+    Quelle: Wikimedia Commons<br>
+    Lizenz: CC BY-SA 4.0<br>
+    https://commons.wikimedia.org/wiki/File:Man_light_portrait.jpg
+</p>
+
+<p>
+    <a href="index.html">Zurück zur Startseite</a>
+</p>
+
+</body>
+</html>
